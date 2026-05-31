@@ -1,0 +1,11 @@
+data/
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.keras
+*.ckpt
+__pycache__/
+.venv/
+.env
+.ipynb_checkpoints/
